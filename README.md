@@ -11,9 +11,9 @@ and [JQueryUI](http://jqueryui.com/)
 [![Markdown Lint](https://github.com/ba-st/Willow-JQueryUI/actions/workflows/markdown-lint.yml/badge.svg)](https://github.com/ba-st/Willow-JQueryUI/actions/workflows/markdown-lint.yml)
 
 [![GitHub release](https://img.shields.io/github/release/ba-st/Willow-JQueryUI.svg)](https://github.com/ba-st/Willow-JQueryUI/releases/latest)
-[![Pharo 9.0](https://img.shields.io/badge/Pharo-9.0-informational)](https://pharo.org)
-[![Pharo 10](https://img.shields.io/badge/Pharo-10-informational)](https://pharo.org)
-[![Pharo 11](https://img.shields.io/badge/Pharo-11-informational)](https://pharo.org)
+[![Pharo 12](https://img.shields.io/badge/Pharo-12-informational)](https://pharo.org)
+[![Pharo 13](https://img.shields.io/badge/Pharo-13-informational)](https://pharo.org)
+[![Pharo 14](https://img.shields.io/badge/Pharo-14-informational)](https://pharo.org)
 
 The project goal is to complement Willow with a component supplier that allows
 the creation of JQuery UI applications.
